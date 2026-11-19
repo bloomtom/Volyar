@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/VolyConverterTests/VolyConverterTests.csproj" />
+    <Project Path="Tests/VolyDatabaseTests/VolyDatabaseTests.csproj" />
+    <Project Path="Tests/VolyExportsTests/VolyExportsTests.csproj" />
+    <Project Path="Tests/VolyExternalApiAccessTests/VolyExternalApiAccessTests.csproj" />
+    <Project Path="VolyTests/VolyTests.csproj" />
+  </Folder>
+  <Project Path="Volyar/Volyar.csproj" />
+  <Project Path="VolyConverter/VolyConverter.csproj" />
+  <Project Path="VolyDatabase/VolyDatabase.csproj" />
+  <Project Path="VolyExports/VolyExports.csproj" />
+  <Project Path="VolyExternalApiAccess/VolyExternalApiAccess.csproj" />
+  <Project Path="VolyFiles/VolyFiles.csproj" />
+</Solution>
