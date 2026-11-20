@@ -14,7 +14,9 @@ namespace VolyExternalApiAccess.Darr
     public enum DarrApiVersion
     {
         None,
-        V3
+        V1,
+        V3,
+        V5
     }
 
     internal class DarrApiVersionResponse
@@ -42,17 +44,13 @@ namespace VolyExternalApiAccess.Darr
             this.username = username;
             this.password = password;
 
-            switch (darrApiVersion)
+            baseApi = darrApiVersion switch
             {
-                case DarrApiVersion.V3:
-                    baseApi = "/api/v3/";
-                    break;
-                case DarrApiVersion.None:
-                    baseApi = "/api/";
-                    break;
-                default:
-                    throw new Exception("API version {} not supported");
-            }
+                DarrApiVersion.V5 => "/api/v5/",
+                DarrApiVersion.V3 => "/api/v3/",
+                DarrApiVersion.V1 => "/api/",
+                _ => throw new Exception("API version not supported")
+            };
         }
 
         protected async Task<ApiResponse<T>> QueryApiAsync<T>(Func<HttpClient, Task<ApiResponse<T>>> apiQuery)
@@ -87,8 +85,9 @@ namespace VolyExternalApiAccess.Darr
 
             return result.Value.Current switch
             {
+                "v5" => DarrApiVersion.V5,
                 "v3" => DarrApiVersion.V3,
-                _ => DarrApiVersion.None,
+                _ => DarrApiVersion.V5, // Attempt to use the latest version supported.
             };
         }
     }

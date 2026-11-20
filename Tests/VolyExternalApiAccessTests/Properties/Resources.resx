@@ -810,4 +810,194 @@
   ]
 }</value>
   </data>
+  <data name="SonarrV5ApiResult" xml:space="preserve">
+    <value>{
+  "title": "/home/volyar/series/My Show/myshow.mp4",
+  "parsedEpisodeInfo": {
+    "releaseTitle": "My.Show.S01E01",
+    "seriesTitle": "My Show",
+    "seriesTitleInfo": {
+      "title": "My Show",
+      "titleWithoutYear": "My Show",
+      "year": 0
+    },
+    "quality": {
+      "quality": {
+        "id": 1,
+        "name": "HDTV-720p",
+        "source": "television",
+        "resolution": 720
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "seasonNumbers": [
+      1
+    ],
+    "seasonNumber": 1,
+    "episodeNumbers": [
+      1
+    ],
+    "absoluteEpisodeNumbers": [],
+    "specialAbsoluteEpisodeNumbers": [],
+    "languages": [
+      {
+        "id": 0,
+        "name": "Unknown"
+      }
+    ],
+    "fullSeason": false,
+    "isPartialSeason": false,
+    "isMultiSeason": false,
+    "isSeasonExtra": false,
+    "isSplitEpisode": false,
+    "isMiniSeries": false,
+    "special": false,
+    "releaseHash": "",
+    "seasonPart": 0,
+    "releaseTokens": "My.Show.S01E01",
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "isPossibleSceneSeasonSpecial": false,
+    "releaseType": "singleEpisode"
+  },
+  "series": {
+    "title": "My Show",
+    "sortTitle": "my show",
+    "status": "continuing",
+    "ended": false,
+    "overview": "Some description.",
+    "network": "",
+    "airTime": "01:00",
+    "images": [
+      {
+        "coverType": "banner",
+        "remoteUrl": "https://artworks.thetvdb.com/banners/v4/series/300000/banners/0.jpg"
+      },
+      {
+        "coverType": "poster",
+        "remoteUrl": "https://artworks.thetvdb.com/banners/v4/series/300000/posters/0.jpg"
+      },
+      {
+        "coverType": "fanart",
+        "remoteUrl": "https://artworks.thetvdb.com/banners/v4/series/300000/backgrounds/0.jpg"
+      },
+      {
+        "coverType": "clearlogo",
+        "remoteUrl": "https://artworks.thetvdb.com/banners/v4/series/300000/clearlogo/0.png"
+      }
+    ],
+    "language": {
+      "id": 1,
+      "name": "English"
+    },
+    "originalLanguage": {
+      "id": 1,
+      "name": "English"
+    },
+    "seasonType": "official",
+    "seasons": [
+      {
+        "seasonNumber": 0,
+        "monitored": false
+      },
+      {
+        "seasonNumber": 1,
+        "monitored": false
+      },
+      {
+        "seasonNumber": 2,
+        "monitored": true
+      }
+    ],
+    "seasonTypes": [
+      {
+        "name": "Aired Order",
+        "type": "official",
+        "seasonNumbers": [
+          1
+        ],
+        "episodeCount": 1
+      },
+      {
+        "name": "DVD Order",
+        "type": "dvd",
+        "seasonNumbers": [
+          1
+        ],
+        "episodeCount": 1
+      }
+    ],
+    "translations": [],
+    "year": 2020,
+    "path": "/usr/media/series/My Show",
+    "qualityProfileId": 1,
+    "seasonFolder": true,
+    "monitored": true,
+    "monitorNewItems": "all",
+    "useSceneNumbering": true,
+    "runtime": 25,
+    "tvdbId": 300000,
+    "tvRageId": 0,
+    "tvMazeId": 50000,
+    "tmdbId": 10000000,
+    "firstAired": "2021-07-04T00:00:00Z",
+    "lastAired": "2026-12-30T00:00:00Z",
+    "seriesType": "standard",
+    "cleanTitle": "my-show",
+    "originalTitle": "",
+    "cleanOriginalTitle": "",
+    "imdbId": "tt10000000",
+    "titleSlug": "my-show",
+    "certification": "TV-14",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "tags": [],
+    "added": "2020-02-1T12:00:00.0Z",
+    "ratings": {
+      "votes": 1,
+      "value": 10
+    },
+    "languageProfileId": 1,
+    "id": 1
+  },
+  "episodes": [
+    {
+      "seriesId": 100,
+      "tvdbId": 1,
+      "episodeFileId": 5000,
+      "seasonNumber": 1,
+      "episodeNumber": 1,
+      "title": "My episode",
+      "airDate": "2020-1-1",
+      "airDateUtc": "2020-1-1T12:00:00Z",
+      "runtime": 24,
+      "overview": "Some description.",
+      "hasFile": true,
+      "monitored": true,
+      "absoluteEpisodeNumber": 1,
+      "sceneAbsoluteEpisodeNumber": 1,
+      "sceneEpisodeNumber": 1,
+      "sceneSeasonNumber": 1,
+      "unverifiedSceneNumbering": false,
+      "id": 8000
+    }
+  ],
+  "languages": [
+    {
+      "id": 1,
+      "name": "English"
+    }
+  ],
+  "customFormats": [],
+  "customFormatScore": 0
+}</value>
+  </data>
 </root>

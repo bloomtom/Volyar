@@ -24,21 +24,22 @@ namespace VolyConverterTests
         [TestMethod]
         public void TestConversion()
         {
-            var globalTemp = Path.Join(Environment.CurrentDirectory, "testing\\globaltemp");
+            var globalTemp = Path.Join(Environment.CurrentDirectory, "testing", "globaltemp");
             Directory.CreateDirectory(globalTemp);
 
-            var inputDirectory = Path.Join(Environment.CurrentDirectory, "testing\\input");
+            var inputDirectory = Path.Join(Environment.CurrentDirectory, "testing", "input");
             Directory.CreateDirectory(inputDirectory);
 
-            if (!File.Exists("testing\\input\\test5.mkv")) { File.Copy(Path.Join(Environment.CurrentDirectory, "..\\..\\..\\test5.mkv"), "testing\\input\\test5.mkv"); }
-            if (!File.Exists("testing\\input\\test52.mkv")) { File.Copy(Path.Join(Environment.CurrentDirectory, "..\\..\\..\\test52.mkv"), "testing\\input\\test52.mkv"); }
-            if (!File.Exists("testing\\input\\testfile.ogg")) { File.Copy(Path.Join(Environment.CurrentDirectory, "..\\..\\..\\testfile.ogg"), "testing\\input\\testfile.ogg"); }
-            if (!File.Exists("testing\\input\\testfile2.ogg")) { File.Copy(Path.Join(Environment.CurrentDirectory, "..\\..\\..\\testfile2.ogg"), "testing\\input\\testfile2.ogg"); }
+            foreach (var fileName in new[] { "test5.mkv", "test52.mkv", "testfile.ogg", "testfile2.ogg" })
+            {
+                var destination = Path.Join(inputDirectory, fileName);
+                if (!File.Exists(destination)) { File.Copy(Path.Join(AppContext.BaseDirectory, fileName), destination); }
+            }
 
-            var libraryTemp = Path.Join(Environment.CurrentDirectory, "testing\\librarytemp");
+            var libraryTemp = Path.Join(Environment.CurrentDirectory, "testing", "librarytemp");
             Directory.CreateDirectory(libraryTemp);
 
-            var outputDirectory = Path.Join(Environment.CurrentDirectory, "testing\\output");
+            var outputDirectory = Path.Join(Environment.CurrentDirectory, "testing", "output");
             Directory.CreateDirectory(outputDirectory);
 
             string litePath = Path.Combine(Environment.CurrentDirectory, "temp.sqlite");

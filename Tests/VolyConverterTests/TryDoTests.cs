@@ -48,7 +48,7 @@ namespace VolyConverterTests
         public void TestTryDoExceed()
         {
             int i = 0;
-            Assert.ThrowsException<TimeoutException>(new Action(() =>
+            Assert.Throws<TimeoutException>(new Action(() =>
             {
                 TryDo.Try(new Action(() =>
                 {
@@ -63,7 +63,7 @@ namespace VolyConverterTests
         public void TestTryDoInstantThrow()
         {
             int i = 0;
-            Assert.ThrowsException<TaskCanceledException>(new Action(() =>
+            Assert.Throws<TaskCanceledException>(new Action(() =>
             {
                 TryDo.Try(new Action(() =>
                 {

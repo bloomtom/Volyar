@@ -16,7 +16,7 @@ namespace VolyConverterTests
         [TestMethod]
         public void TestCompleteItemsLimit()
         {
-            Assert.ThrowsException<ArgumentOutOfRangeException>(() => { var items = new CompleteItems<int>(0); });
+            Assert.Throws<ArgumentOutOfRangeException>(() => { var items = new CompleteItems<int>(0); });
 
             LimitTest(1);
             LimitTest(10);
