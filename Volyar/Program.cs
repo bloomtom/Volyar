@@ -29,11 +29,10 @@ namespace Volyar
         public static void Main(string[] args)
         {
             // NLog: setup the logger first to catch all errors
-            var logger = NLogBuilder.ConfigureNLog("nlog.config").GetCurrentClassLogger();
+            NLog.LogManager.Setup().LoadConfigurationFromAppSettings();
+            var logger = NLog.LogManager.GetCurrentClassLogger();
             try
             {
-                NLog.LogManager.LoadConfiguration("nlog.config");
-
                 Options commandOptions = null;
                 try
                 {
